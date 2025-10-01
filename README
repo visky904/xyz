@@ -1,0 +1,2 @@
+before executing code, install libraries:
+pip install networkx matplotlib
